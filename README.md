@@ -11,6 +11,13 @@ actually broke through as independent young artists, then adapted to *your* cons
 
 ---
 
+## Start here
+
+👉 **[`00-YOUR-MAP.md`](00-YOUR-MAP.md)** — your personalized map (gear ✅, ~$0–1k/mo budget,
+melodic + masked-persona lane, built around your real bottleneck: *focus / sticking to one
+lane*). Read this first; it ties the whole system to your situation. The files below are the
+reference library it draws on.
+
 ## Read in this order
 
 | # | File | What it gives you |
